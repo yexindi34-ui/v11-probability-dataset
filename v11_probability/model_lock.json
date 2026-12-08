@@ -1,0 +1,15 @@
+{
+  "selected": "B2_beta_hierarchy",
+  "train_global_probability": 0.0724594107035478,
+  "history_prior_strength": 14.731599397343668,
+  "beta_alpha": 0.9312242285961778,
+  "beta_beta": 12.278113754598994,
+  "train_windows": 1680,
+  "train_clicks": 3326,
+  "train_converted_clicks": 241,
+  "train_orders": 265,
+  "fixed_sample_source_sha": "5866f9ab782b5a88f268c67f995a457be295b0feb2111bea7ae04cec33bbf700",
+  "fixed_prediction_source_sha": "9e4d5005ac037e0696ac852f282999a1672cec92acaec1531005065eb135ab37",
+  "label_kind": "at least one order in seven-day attribution per simulated click",
+  "selection": "validation only; no real promotion"
+}

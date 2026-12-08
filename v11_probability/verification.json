@@ -1,0 +1,16 @@
+{
+  "verified": true,
+  "unique_clicks": 273623,
+  "click_event_dedup_verified": true,
+  "order_events": 46478,
+  "all_cohort_rows_verified": 3285140,
+  "all_H7_labels_verified": 419548,
+  "old_V11_frozen_unchanged": true,
+  "same_training_and_test_keys": true,
+  "probability_metrics_recomputed": 8,
+  "old_count_nll_independently_recomputed": true,
+  "new_binary_label_only": true,
+  "real_H7_eligible": 0,
+  "source_sha": "16c5deaa00d20cd86acb979218318ffae0b43517299963790c4f204741a1a41c",
+  "labels_sha": "46797670d4cd67787ceef48d20563533869c71f8d2f61854fe3897ee987cc8e4"
+}

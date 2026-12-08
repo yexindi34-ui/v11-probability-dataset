@@ -1,0 +1,4 @@
+split,old_windows,old_clicks,common_windows,common_clicks,excluded_windows
+train,1680,3326,1680,3326,0
+test,3741,6054,3741,6054,0
+validation,3125,6366,3125,6366,0

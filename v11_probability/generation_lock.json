@@ -1,0 +1,17 @@
+{
+  "version": "V11-P independent probability extension",
+  "seed": 20261206,
+  "model": "Bernoulli(p=V9 neutral intensity / 1.15); converted clicks then 1+Poisson(0.15) orders; no old realized orders used",
+  "multiplicity_extra_mean": 0.15,
+  "click_rows": 273623,
+  "converting_clicks": 20251,
+  "unique_orders": 23239,
+  "event_rows": 46478,
+  "cohort_rows": 3285140,
+  "source_traffic_sha": "06b31e8dc746dfa16d3ad8e81f58d313b3478c33b2cedb8f126efd2124b64172",
+  "source_lifecycle_sha": "d75a282d3d7de79d1883b6a457d8c3e9448671b4693928f9305a5eae450df9d5",
+  "source_pair_map_sha": "bff24116c916254af529bc57c3431f52113660cf03cb5aff804e46566ee2f134",
+  "source_v11_config_sha": "6feb8e56a27f551366bd2b45e9b241f9226b047e64145d1c9ff77b17378786c5",
+  "fast_slow_share_clicks_and_orders": true,
+  "legacy_v11_binary_unrecoverable": true
+}
